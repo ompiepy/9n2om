@@ -7,6 +7,7 @@
 - [IRLP Status Issues](https://www.irlp.net/statusissues.html)
 
 ## IRLP Readings
+- [IRLP New Node Installation Pages](https://irlp.net/new-install/)
 - [PiRLP Node Installation Manual](https://www.irlp.net/pi/manual.pdf)
 - [IRLP After Install Manual](https://www.irlp.net/new-install/afterinstallv2.pdf)
 - [IRLPvCON User's Manual](http://stn5511.ip.irlp.net/irlpvcon/manual.pdf)
