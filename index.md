@@ -4,6 +4,7 @@
 - [IRLPvMON](http://stn5511.ip.irlp.net/irlpvmon/)
 - [IRLPvCON](http://stn5511.ip.irlp.net/irlpvcon/)
 - [IRLP Web Admin](http://stn5511.ip.irlp.net/control/)
+- [IRLP Status Issues](https://www.irlp.net/statusissues.html)
 
 ## IRLP Readings
 - [PiRLP Node Installation Manual](https://www.irlp.net/pi/manual.pdf)
@@ -17,3 +18,7 @@
 
 ## HAM Contacts
 - [W6KTM](https://www.qrz.com/db/W6KTM)
+
+http://www.arrl.org/affiliated-club-resources
+https://media.wix.com/ugd/577d4a_87381f4bb96449f1b2be92ae73443608.pdf
+https://gnpn.org/whatwedo/radio-mala/
